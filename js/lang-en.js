@@ -1,6 +1,6 @@
 window.I18N = window.I18N || {};
 window.I18N.en = {
-  "meta.title": "Nova Dock — A dock that makes Windows feel alive",
+  "meta.title": "Zenith Dock — A dock that makes Windows feel alive",
   "nav.features": "Features",
   "nav.widgets": "Widgets",
   "nav.get": "Get it",
@@ -10,7 +10,7 @@ window.I18N.en = {
   "hero.chip2": "Light & fast",
   "hero.chip3": "12 languages",
   "hero.title": "A dock that makes <span class=\"grad\">Windows feel alive</span>",
-  "hero.lead": "Nova Dock is a fast, beautiful and endlessly customizable dock for Windows. Launch apps, glance at live widgets, preview windows and keep everything organized — with smooth animations and a style that is entirely yours.",
+  "hero.lead": "Zenith Dock is a fast, beautiful and endlessly customizable dock for Windows. Launch apps, glance at live widgets, preview windows and keep everything organized — with smooth animations and a style that is entirely yours.",
   "cta.store": "Coming soon to Microsoft Store",
   "cta.explore": "Explore the features",
   "p1.t": "No lag",
@@ -19,7 +19,7 @@ window.I18N.en = {
   "p2.d": "Apps from the Microsoft Store are remembered by their permanent ID, so an update never turns an icon into a question mark. No more fixing links by hand.",
   "p3.t": "The best dock for Windows",
   "p3.d": "Fast, polished and entirely yours — built to be the dock you never want to replace.",
-  "hero.alt": "Nova Dock on the desktop",
+  "hero.alt": "Zenith Dock on the desktop",
 
   "feat.eyebrow": "Everything you need",
   "feat.title": "Packed with features, still effortless",
@@ -48,7 +48,7 @@ window.I18N.en = {
   "f11.t": "Badges & indicators",
   "f11.d": "Notification badges and running-app indicators keep you informed at a glance.",
   "f12.t": "Backup & self-healing",
-  "f12.d": "Settings are backed up automatically. If something goes wrong, Nova Dock restarts on its own, restores your settings and tells you it did. Mirror backups to a cloud folder if you like.",
+  "f12.d": "Settings are backed up automatically. If something goes wrong, Zenith Dock restarts on its own, restores your settings and tells you it did. Mirror backups to a cloud folder if you like.",
 
   "f13.t": "AI chats, one click away",
   "f13.d": "Ask ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok or DeepSeek right from the dock: type a question, pick a chat and go. Add your own chats too.",
@@ -95,7 +95,7 @@ window.I18N.en = {
 
   "s7.eyebrow": "Prayer & Bible",
   "s7.title": "Make room for prayer and the Word",
-  "s7.p": "Choose the times you want to read the Bible and how many times a day you want to pray, and Nova Dock reminds you gently — with a Bible verse in the reminder, a reading plan and a quiet-time timer.",
+  "s7.p": "Choose the times you want to read the Bible and how many times a day you want to pray, and Zenith Dock reminds you gently — with a Bible verse in the reminder, a reading plan and a quiet-time timer.",
   "s7.l1": "You pick the times, and how many prayer reminders you want each day",
   "s7.l2": "Reading plans: New Testament in 90 days, Psalms and Proverbs, or the whole Bible in a year",
   "s7.l3": "Verses in 10 languages, shown in the reminder",
@@ -162,16 +162,16 @@ window.I18N.en = {
 
   "s4.eyebrow": "Themes",
   "s4.title": "Make it yours",
-  "s4.p": "Pick from 29 themes — from deep glass to macOS-style capsules and a 3D shelf — or craft your own with shapes, gradients, gloss, borders, reflections, shadows and background images. Keep favorites one click away, or let Nova Dock change the theme automatically during the day.",
+  "s4.p": "Pick from 29 themes — from deep glass to macOS-style capsules and a 3D shelf — or craft your own with shapes, gradients, gloss, borders, reflections, shadows and background images. Keep favorites one click away, or let Zenith Dock change the theme automatically during the day.",
   "s4.l1": "Gradients with adjustable angle, softness and direction",
   "s4.l2": "Favorite themes and a quick theme switcher",
   "s4.l3": "Scheduled themes for day and night",
-  "s4.alt": "Nova Dock themes",
+  "s4.alt": "Zenith Dock themes",
 
   "fin.title": "Ready to give your desktop a new look?",
-  "fin.sub": "Nova Dock is on its way to the Microsoft Store.",
+  "fin.sub": "Zenith Dock is on its way to the Microsoft Store.",
 
-  "foot.text": "Nova Dock is a Windows application. Windows and Microsoft Store are trademarks of Microsoft Corporation. All product names shown in screenshots belong to their respective owners.",
+  "foot.text": "Zenith Dock is a Windows application. Windows and Microsoft Store are trademarks of Microsoft Corporation. All product names shown in screenshots belong to their respective owners.",
   "legal.home": "Home",
   "foot.privacy": "Privacy Policy"
 };

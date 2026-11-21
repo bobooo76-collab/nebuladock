@@ -1,6 +1,6 @@
 (function () {
   var DEFAULT_LANG = "en";
-  var KEY = "novadock-lang";
+  var KEY = "zenithdock-lang";
 
   function stored() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }

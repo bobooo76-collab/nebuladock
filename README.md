@@ -1,4 +1,4 @@
-# Nova Dock — public page
+# Zenith Dock — public page
 
 Static one-page site (HTML, CSS, JavaScript). No build step. It contains no application code.
 
@@ -18,4 +18,4 @@ and add `"cta.getstore"` to both language files.
 
 ## Publish
 
-GitHub Pages: repository `novadock`, branch `main`, folder `/ (root)`.
+GitHub Pages: repository `zenithdock`, branch `main`, folder `/ (root)`.
