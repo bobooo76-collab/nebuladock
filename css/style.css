@@ -414,3 +414,9 @@ body { padding-top: 72px; }
 .tthemes button:hover { color: var(--text); background: rgba(255, 255, 255, 0.09); }
 .tthemes button.on { color: #fff; border-color: transparent; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
 @media (max-width: 880px) { .tstage { height: 360px; padding-bottom: 28px; } }
+
+.card { background: rgba(14, 16, 34, 0.72); border-color: rgba(255, 255, 255, 0.14); backdrop-filter: blur(10px); }
+.card:hover { background: rgba(26, 28, 54, 0.8); }
+.chip { background: rgba(14, 16, 34, 0.7); border-color: rgba(255, 255, 255, 0.18); color: #c9cfe6; backdrop-filter: blur(8px); }
+
+.tnote { position: absolute; z-index: 1; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(520px, 84%); margin: 0; text-align: center; color: rgba(255, 255, 255, 0.62); font-size: 15px; line-height: 1.5; pointer-events: none; }

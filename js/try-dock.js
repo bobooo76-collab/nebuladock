@@ -237,12 +237,13 @@
 
   els.forEach(function (it) {
     it.el.addEventListener("focus", function () {
+      if (!it.el.matches(":focus-visible")) return;
       var cr = it.el.offsetLeft + it.el.offsetWidth / 2;
       mouseX = cr;
       setTargets();
       kick();
     });
-    it.el.addEventListener("blur", function () { mouseX = null; setTargets(); kick(); });
+    it.el.addEventListener("blur", function () { if (!it.el.matches(":focus-visible") && mouseX !== null && dock.classList.contains("hot")) return; mouseX = null; setTargets(); kick(); });
     it.el.addEventListener("click", function () {
       var ic = it.el.querySelector(".tic");
       ic.classList.remove("bounce");
