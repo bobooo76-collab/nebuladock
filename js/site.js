@@ -1,6 +1,6 @@
 (function () {
   var DEFAULT_LANG = "en";
-  var KEY = "zenithdock-lang";
+  var KEY = "nebuladock-lang";
 
   function stored() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }
