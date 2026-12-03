@@ -205,7 +205,7 @@ window.I18N.en = {
   "try.eyebrow": "Try it",
   "try.title": "Play with the dock",
   "try.sub": "Hover over the icons, click the calendar and the note, and switch the theme.",
-  "try.note": "A simplified reference preview — the real dock has far more features, themes and widgets.",
+  "try.note": "A simplified reference preview,\nthe real dock has far more features, themes and widgets.",
   "try.hint": "Move your mouse over the dock",
   "theme.nebula": "Nebula",
   "theme.glass": "Glass",

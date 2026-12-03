@@ -419,4 +419,5 @@ body { padding-top: 72px; }
 .card:hover { background: rgba(26, 28, 54, 0.8); }
 .chip { background: rgba(14, 16, 34, 0.7); border-color: rgba(255, 255, 255, 0.18); color: #c9cfe6; backdrop-filter: blur(8px); }
 
-.tnote { position: absolute; z-index: 1; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(520px, 84%); margin: 0; text-align: center; color: rgba(255, 255, 255, 0.62); font-size: 15px; line-height: 1.5; pointer-events: none; }
+.tnote { position: absolute; z-index: 1; top: 150px; left: 50%; transform: translateX(-50%); transition: top .45s ease; white-space: pre-line; width: min(620px, 90%); margin: 0; text-align: center; color: rgba(255, 255, 255, 0.62); font-size: 15px; line-height: 1.5; pointer-events: none; }
+.tstage.used .tnote { top: 118px; }
