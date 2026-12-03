@@ -194,11 +194,12 @@
   function placeTip() {
     if (hot < 0 || mouseX === null) { tip.classList.remove("on"); return; }
     var it = els[hot];
-    var r = it.el.firstChild.getBoundingClientRect();
+    var r = it.el.getBoundingClientRect();
+    var lift = (it.scale - 1) * 8 * it.scale * fitK;
     var sr = stage.getBoundingClientRect();
     tip.textContent = it.label;
     tip.style.left = (r.left - sr.left + r.width / 2).toFixed(1) + "px";
-    tip.style.top = (r.top - sr.top - 24).toFixed(1) + "px";
+    tip.style.top = (r.top - sr.top - lift - 24).toFixed(1) + "px";
     tip.classList.add("on");
   }
 
